@@ -328,3 +328,8 @@ This project is open source
 ---
 
 **🎉 This is a complete AI agent system with production-ready Notion integration, advanced memory management, and MCP protocol implementation!**
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/ankitmalik84-notion-mcp-server).
+
